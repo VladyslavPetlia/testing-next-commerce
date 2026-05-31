@@ -5,6 +5,7 @@ import { Suspense } from "react";
 import MobileMenu from "./mobile-menu";
 import Search, { SearchSkeleton } from "./search";
 import LogoSquare from "@/components/logo-square";
+import CartModal from "@/components/cart/modal";
 
 const {SITE_NAME} = process.env
 
@@ -52,7 +53,9 @@ export async function Navbar(){
           </Suspense>
         </div>
         <div className="flex justify-end md:w-1/3">
-          {/* <CartModal /> */}
+          <Suspense fallback={<div className="h-6 w-6 animate-pulse bg-gray-200 rounded" />}>
+            <CartModal />
+          </Suspense>
         </div>
       </div>
     </nav>
