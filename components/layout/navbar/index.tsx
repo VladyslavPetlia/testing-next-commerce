@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import MobileMenu from "./mobile-menu";
 import Search, { SearchSkeleton } from "./search";
-import LogoSquare from "../../web/logo-square";
+import LogoSquare from "@/components/logo-square";
 
 const {SITE_NAME} = process.env
 
